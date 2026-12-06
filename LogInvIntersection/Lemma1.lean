@@ -1,4 +1,6 @@
-import Mathlib
+module
+
+public import Mathlib
 
 set_option linter.style.header false
 
@@ -12,6 +14,8 @@ m = -ln a (> 0) 로 매개변수를 바꿔서 쓴다.
   L m   = ln m / m                    ( = 문서의 L = log_a α )
   Sol a = {x | 0 < x ∧ log_a x = a^x}
 -/
+
+@[expose] public section
 
 open Set
 
