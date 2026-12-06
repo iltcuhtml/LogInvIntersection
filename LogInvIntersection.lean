@@ -1,1 +1,4 @@
-import LogInvIntersection.Basic
+import LogInvIntersection.Lemma1
+import LogInvIntersection.Lemma2
+import LogInvIntersection.Lemma3
+import LogInvIntersection.Main
